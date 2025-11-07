@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trung Tâm Ngoại Ngữ | Học &amp; Phát Triển</title>
+  <meta name="description" content="Trang giới thiệu trung tâm ngoại ngữ: khóa học, giảng viên, lịch học, liên hệ." />
+  <style>
+    /* Reset & base */
+    :root{--primary:#1e90ff;--accent:#f59e0b;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#0f172a;background:var(--bg);line-height:1.5}
+    a{color:var(--primary);text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{background:linear-gradient(90deg, rgba(30,144,255,0.12), rgba(245,158,11,0.06));backdrop-filter: blur(4px);}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:8px;background:var(--primary);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav ul{display:flex;gap:16px;list-style:none}
+    .cta{background:var(--primary);color:#fff;padding:10px 14px;border-radius:10px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+    .hero h1{font-size:clamp(24px,3.6vw,40px);margin-bottom:12px}
+    .hero p{color:var(--muted);margin-bottom:18px}
+    .search-card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .courses-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .course{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid rgba(15,23,42,0.04)}
+    .course h4{margin-bottom:6px}
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;font-size:12px;background:rgba(30,144,255,0.12);color:var(--primary)}
+
+    /* Sections */
+    section{margin-top:28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .teacher{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#eef2ff,#fff)}
+
+    /* Schedule */
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:12px;border-bottom:1px solid #eef2ff;text-align:left}
+    th{background:#fbfdff}
+
+    /* Contact */
+    form{display:grid;gap:12px}
+    input,textarea,select{padding:12px;border-radius:8px;border:1px solid #e6eef8;font-size:14px}
+    button[type=submit]{padding:12px;border-radius:10px;border:0;background:var(--primary);color:#fff;font-weight:600}
+
+    /* Footer */
+    footer{padding:18px 0;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .courses-grid{grid-template-columns:repeat(2,1fr)}
+      nav ul{display:none}
+    }
+    @media (max-width:600px){
+      .courses-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">ET</div>
+        <div>
+          <strong>EduTalk</strong>
+          <div style="font-size:12px;color:var(--muted)">Trung tâm ngoại ngữ</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#courses">Khóa học</a></li>
+          <li><a href="#teachers">Giảng viên</a></li>
+          <li><a href="#schedule">Lịch học</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#contact">Đăng ký</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div>
+        <h1>Học ngoại ngữ — Tự tin giao tiếp, mở rộng cơ hội</h1>
+        <p>Khóa tiếng Anh, tiếng Nhật, tiếng Hàn cho mọi lứa tuổi: thiếu nhi, thanh thiếu niên, người đi làm. Giáo viên bản ngữ — lộ trình cá nhân hóa.</p>
+        <div class="card">
+          <strong>Tại sao chọn chúng tôi?</strong>
+          <ul style="margin-top:8px;color:var(--muted)">
+            <li>Giáo trình chuẩn quốc tế</li>
+            <li>Lớp học nhỏ, kèm sát tiến độ</li>
+            <li>Luyện kỹ năng giao tiếp thực tế</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside>
+        <div class="search-card">
+          <h3>Tra cứu khóa học</h3>
+          <p style="color:var(--muted);font-size:14px">Chọn ngôn ngữ và cấp độ để xem khóa phù hợp</p>
+          <form onsubmit="event.preventDefault();alert('Cảm ơn! Chúng tôi sẽ liên hệ với bạn.');">
+            <select aria-label="Ngôn ngữ">
+              <option>Tiếng Anh</option>
+              <option>Tiếng Nhật</option>
+              <option>Tiếng Hàn</option>
+              <option>Tiếng Trung</option>
+            </select>
+            <select aria-label="Cấp độ">
+              <option>Sơ cấp</option>
+              <option>Trung cấp</option>
+              <option>Nâng cao</option>
+              <option>Giao tiếp</option>
+            </select>
+            <input type="text" placeholder="Họ và tên" required />
+            <input type="tel" placeholder="Số điện thoại" required />
+            <button class="cta" type="submit" style="width:100%">Tìm khóa học</button>
+          </form>
+
+          <div class="courses-grid" style="margin-top:12px">
+            <div class="course">
+              <div class="badge">Tiếng Anh</div>
+              <h4>Giao tiếp cơ bản</h4>
+              <p style="color:var(--muted);font-size:13px">8 tuần • 2 buổi/tuần</p>
+            </div>
+            <div class="course">
+              <div class="badge">Tiếng Nhật</div>
+              <h4>N5 - Sơ cấp</h4>
+              <p style="color:var(--muted);font-size:13px">12 tuần • 3 buổi/tuần</p>
+            </div>
+            <div class="course">
+              <div class="badge">Tiếng Hàn</div>
+              <h4>Giao tiếp doanh nghiệp</h4>
+              <p style="color:var(--muted);font-size:13px">10 tuần • 2 buổi/tuần</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="courses">
+      <h2>Khóa học nổi bật</h2>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="card">
+          <h3>Tiếng Anh thiếu nhi</h3>
+          <p style="color:var(--muted);font-size:14px">Chương trình vui nhộn, giáo viên bản xứ, phát triển toàn diện 4 kỹ năng.</p>
+          <p style="margin-top:8px"><strong>Giá:</strong> 2.500.000 / khóa</p>
+        </div>
+        <div class="card">
+          <h3>Tiếng Anh giao tiếp</h3>
+          <p style="color:var(--muted);font-size:14px">Luyện phản xạ, thảo luận và thuyết trình. Tập trung vào kỹ năng thực hành.</p>
+          <p style="margin-top:8px"><strong>Giá:</strong> 3.000.000 / khóa</p>
+        </div>
+        <div class="card">
+          <h3>Tiếng Nhật luyện thi JLPT</h3>
+          <p style="color:var(--muted);font-size:14px">Lộ trình thi rõ ràng, kiểm tra định kì, luyện kỹ năng đọc - nghe.</p>
+          <p style="margin-top:8px"><strong>Giá:</strong> 3.200.000 / khóa</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="teachers">
+      <h2>Giảng viên của chúng tôi</h2>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="card teacher">
+          <div class="avatar"></div>
+          <div>
+            <strong>Ms. Anna</strong>
+            <div style="color:var(--muted);font-size:13px">Giáo viên tiếng Anh - 5 năm kinh nghiệm</div>
+          </div>
+        </div>
+        <div class="card teacher">
+          <div class="avatar"></div>
+          <div>
+            <strong>Mr. Kenji</strong>
+            <div style="color:var(--muted);font-size:13px">Giáo viên tiếng Nhật - Chứng chỉ JLPT N1</div>
+          </div>
+        </div>
+        <div class="card teacher">
+          <div class="avatar"></div>
+          <div>
+            <strong>Ms. Hyejin</strong>
+            <div style="color:var(--muted);font-size:13px">Giáo viên tiếng Hàn - Chuyên giao tiếp</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Lịch học mẫu</h2>
+      <div class="card" style="margin-top:12px">
+        <table>
+          <thead>
+            <tr><th>Khóa</th><th>Thời gian</th><th>Giảng viên</th><th>Phòng</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Giao tiếp cơ bản</td><td>Thứ 2 &amp; Thứ 4 — 18:00-19:30</td><td>Ms. Anna</td><td>Phòng A1</td></tr>
+            <tr><td>JLPT N5</td><td>Thứ 3 &amp; Thứ 5 — 19:00-21:00</td><td>Mr. Kenji</td><td>Phòng B2</td></tr>
+            <tr><td>Tiếng Hàn doanh nghiệp</td><td>Thứ 7 — 09:00-12:00</td><td>Ms. Hyejin</td><td>Phòng C</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Liên hệ &amp; Đăng ký</h2>
+      <div class="card" style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div>
+          <p style="color:var(--muted)">Địa chỉ: 123 Đường Lớn, Quận X, Hà Nội</p>
+          <p style="color:var(--muted)">Hotline: 0123-456-789</p>
+          <p style="color:var(--muted)">Email: contact@edutalk.edu.vn</p>
+          <iframe style="width:100%;height:200px;border:0;margin-top:12px" src="https://www.google.com/maps/embed?pb=!1m18!2m..." aria-hidden="false"></iframe>
+        </div>
+        <div>
+          <form onsubmit="handleContact(event)">
+            <input id="name" type="text" placeholder="Họ và tên" required />
+            <input id="phone" type="tel" placeholder="Số điện thoại" required />
+            <input id="email" type="email" placeholder="Email" />
+            <select id="course">
+              <option>Giao tiếp cơ bản</option>
+              <option>JLPT N5</option>
+              <option>Tiếng Hàn doanh nghiệp</option>
+            </select>
+            <textarea id="note" rows="4" placeholder="Ghi chú (nếu có)"></textarea>
+            <button type="submit">Gửi đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>© <strong>EduTalk</strong> 2025. Bản quyền thuộc về trung tâm.</div>
+      <div style="color:var(--muted);font-size:13px">Mạng xã hội: Facebook • Instagram • YouTube</div>
+    </div>
+  </footer>
+
+  <script>
+    function handleContact(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const phone=document.getElementById('phone').value.trim();
+      if(!name||!phone){alert('Vui lòng nhập tên và số điện thoại.');return}
+      // Đây là demo: tích hợp backend ở đây (fetch POST) khi có server
+      alert('Cảm ơn ' + name + '! Chúng tôi sẽ gọi: ' + phone);
+      e.target.reset && e.target.reset();
+    }
+  </script>
+</body>
+</html>
